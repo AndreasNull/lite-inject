@@ -1,0 +1,16 @@
+{
+    "name": "com.andreasnull.demo",
+    "rootNamespace": "",
+    "references": [
+        "GUID:364ce30d6725e9a459891c25c7c869a4"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": false,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
